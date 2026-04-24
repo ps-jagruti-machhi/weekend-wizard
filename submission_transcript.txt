@@ -1,0 +1,42 @@
+Connected tools: get_weather, book_recs, random_joke, random_dog, trivia
+
+Tool call: get_weather {"latitude": 40.7128, "longitude": -74.006}
+Tool result: {
+  "time": "2026-04-23T09:15",
+  "interval": 900,
+  "temperature_2m": 13.3,
+  "weather_code": 0,
+  "wind_speed_10m": 8.4
+}
+
+Tool call: book_recs {"topic": "mystery", "limit": 2}
+Tool result: {
+  "topic": "mystery",
+  "results": [
+    {
+      "title": "A Caribbean Mystery",
+      "author": "Agatha Christie",
+      "year": 1964,
+      "work": "/works/OL472458W"
+    },
+    {
+      "title": "The Mysterious Affair at Styles",
+      "author": "Agatha Christie",
+      "year": 1920,
+      "work": "/works/OL472715W"
+    }
+  ]
+}
+
+Tool call: random_joke {}
+Tool result: {
+  "joke": "My husband and I were happy for 20 years. And then we met."
+}
+
+Tool call: random_dog {}
+Tool result: {
+  "message": "https://images.dog.ceo/breeds/kelpie/n02105412_4873.jpg",
+  "status": "success"
+}
+
+Agent: Cozy Saturday plan: start with a warm cafe stop, then a quiet reading stretch indoors. Current weather: 13.3°C and wind around 8.4 m/s. Book picks: A Caribbean Mystery by Agatha Christie, The Mysterious Affair at Styles by Agatha Christie. Joke: My husband and I were happy for 20 years. And then we met. Dog pic: https://images.dog.ceo/breeds/kelpie/n02105412_4873.jpg
